@@ -106,8 +106,8 @@ Desarrollador independiente enfocado en programación, desarrollo de software y 
 
 ## Estado del proyecto
 
-En desarrollo.
+Landing Page.
 
 ## Licencia
 
-Pendiente de definir.
+Libre uso. Se permite utilizar, modificar y distribuir este proyecto.
